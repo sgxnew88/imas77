@@ -1,6 +1,6 @@
 <?php
 // bridge.php
-$BACKEND_URL = "https://master.social-co.site/API/index.php";
+$BACKEND_URL = "https://prosperldadsocial.site/imas/API/index.php";
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // Ambil data dari AJAX
